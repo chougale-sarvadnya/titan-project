@@ -1,0 +1,64 @@
+.search{
+    width: 800px !important;
+}
+.name{
+    font-size: 30px !important;
+}
+.sale{
+    height: 38px;
+    padding-top: 8px;
+    font-size: 13px;
+    color: white;
+    background-color: black;
+}
+.static-img{
+    width: 98%;
+    height: 170px;
+    margin-left: 15px;
+    margin-top: 50px;
+}
+.fashion-him-her{
+    display: flex;
+}
+.him,.her{
+    height: 330px;
+    width: 620px;
+    margin-top: 50px;
+    margin-left: 20px;
+}
+.i{ 
+    text-align: center;
+}
+
+
+.log{
+    background-color: #f8f9fa !important;
+        color: #495057 !important;   
+
+}
+/*  */
+
+ @media screen and (max-width:360px){
+ 
+    .him,.her{
+    height: 70px;
+    width: 150px;
+    margin-top: 15px;
+    margin-left: 10px;
+}
+.static-img{
+    width: 95%;
+    height: 50px;
+    margin-left: 7px;
+    margin-top: 15px;
+}
+.search{
+    width: 300px !important;
+}
+.i{
+    display: flex;
+}
+.name{
+    font-size: 0px !important;
+}
+}
